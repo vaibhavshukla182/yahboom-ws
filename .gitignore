@@ -1,0 +1,9 @@
+# Large ML / SLAM models
+ORBvoc.txt
+*.pb
+*.dat
+
+# ROS build artifacts
+**/build/
+**/install/
+**/log/
